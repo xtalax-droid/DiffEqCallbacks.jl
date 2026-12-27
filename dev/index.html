@@ -14,9 +14,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 128 × AMD EPYC 9354 32-Core Processor
+  CPU: 112 × AMD EPYC 7663 56-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-20.1.8 (ORCJIT, znver4)
+  LLVM: libLLVM-20.1.8 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:
@@ -50,7 +50,7 @@ Environment:
   <span class="sgr90">[864edb3b] </span>DataStructures v0.19.7
   <span class="sgr90">[e2d170a0] </span>DataValueInterfaces v1.0.0
   <span class="sgr90">[8bb1440f] </span>DelimitedFiles v1.9.1
-  <span class="sgr90">[2b5f629d] </span>DiffEqBase v7.23.3
+  <span class="sgr90">[2b5f629d] </span>DiffEqBase v7.23.4
   <span class="sgr90">[459566f4] </span>DiffEqCallbacks v4.20.3 `~/_work/DiffEqCallbacks.jl/DiffEqCallbacks.jl`
   <span class="sgr90">[163ba53b] </span>DiffResults v1.1.0
   <span class="sgr90">[b552c78f] </span>DiffRules v1.18.1
@@ -81,7 +81,7 @@ Environment:
   <span class="sgr90">[82899510] </span>IteratorInterfaceExtensions v1.0.0
   <span class="sgr90">[1019f520] </span>JLFzf v0.1.11
   <span class="sgr90">[692b3bcd] </span>JLLWrappers v1.8.0
-  <span class="sgr90">[682c06a0] </span>JSON v1.14.0
+  <span class="sgr90">[682c06a0] </span>JSON v1.15.0
   <span class="sgr90">[ba0b0d4f] </span>Krylov v0.10.14
   <span class="sgr90">[2faa5264] </span>LHLFactorization v2.6.0
   <span class="sgr90">[b964fa9f] </span>LaTeXStrings v1.4.1
@@ -89,7 +89,7 @@ Environment:
   <span class="sgr90">[0e77f7df] </span>LazilyInitializedFields v1.3.0
   <span class="sgr90">[21706172] </span>LazyJLLWrappers v1.2.7
   <span class="sgr90">[87fe0de2] </span>LineSearch v0.1.26
-  <span class="sgr90">[7ed4a6bd] </span>LinearSolve v5.26.3
+  <span class="sgr90">[7ed4a6bd] </span>LinearSolve v5.26.4
   <span class="sgr90">[2ab3a3ac] </span>LogExpFunctions v1.0.6
   <span class="sgr90">[e6f89c97] </span>LoggingExtras v1.3.0
   <span class="sgr90">[1914dd2f] </span>MacroTools v0.5.17
@@ -100,7 +100,7 @@ Environment:
   <span class="sgr90">[46d2c3a1] </span>MuladdMacro v0.2.8
   <span class="sgr90">[77ba4419] </span>NaNMath v1.2.0
   <span class="sgr90">[8913a72c] </span>NonlinearSolve v4.34.1
-  <span class="sgr90">[be0214bd] </span>NonlinearSolveBase v2.59.2
+  <span class="sgr90">[be0214bd] </span>NonlinearSolveBase v2.59.3
   <span class="sgr90">[5959db7a] </span>NonlinearSolveFirstOrder v2.11.4
   <span class="sgr90">[9a2c21bd] </span>NonlinearSolveQuasiNewton v1.17.2
   <span class="sgr90">[26075421] </span>NonlinearSolveSpectralMethods v1.9.1
@@ -119,7 +119,7 @@ Environment:
   <span class="sgr90">[79d7bb75] </span>OrdinaryDiffEqVerner v2.5.4
   <span class="sgr90">[69de0a69] </span>Parsers v3.0.6
   <span class="sgr90">[ccf2f8ad] </span>PlotThemes v3.3.0
-  <span class="sgr90">[995b91a9] </span>PlotUtils v1.5.2
+<span class="sgr33">⌅</span> <span class="sgr90">[995b91a9] </span>PlotUtils v1.5.2
   <span class="sgr90">[91a5bcdd] </span>Plots v1.41.11
   <span class="sgr90">[d236fae5] </span>PreallocationTools v1.7.3
   <span class="sgr90">[aea7be01] </span>PrecompileTools v1.4.0
@@ -137,7 +137,7 @@ Environment:
   <span class="sgr90">[ae029012] </span>Requires v1.3.1
   <span class="sgr90">[9fe22ead] </span>RespecializeParams v1.3.1
   <span class="sgr90">[7e49a35a] </span>RuntimeGeneratedFunctions v0.5.28
-  <span class="sgr90">[0bca4576] </span>SciMLBase v3.63.8
+  <span class="sgr90">[0bca4576] </span>SciMLBase v3.63.9
   <span class="sgr90">[19f34311] </span>SciMLJacobianOperators v0.1.21
   <span class="sgr90">[a6db7da4] </span>SciMLLogging v2.1.2
   <span class="sgr90">[c0aeaf25] </span>SciMLOperators v1.31.2
@@ -160,7 +160,7 @@ Environment:
   <span class="sgr90">[82ae8749] </span>StatsAPI v1.8.0
   <span class="sgr90">[2913bbd2] </span>StatsBase v0.34.14
   <span class="sgr90">[892a3eda] </span>StringManipulation v0.6.1
-  <span class="sgr90">[ec057cc2] </span>StructUtils v2.13.0
+  <span class="sgr90">[ec057cc2] </span>StructUtils v2.13.1
   <span class="sgr90">[2efcf032] </span>SymbolicIndexingInterface v0.3.60
   <span class="sgr90">[3783bdb8] </span>TableTraits v1.0.1
   <span class="sgr90">[bd369af6] </span>Tables v1.14.0
@@ -176,7 +176,7 @@ Environment:
   <span class="sgr90">[2702e6a9] </span>EpollShim_jll v0.0.20230411+1
   <span class="sgr90">[2e619515] </span>Expat_jll v2.11.0+0
   <span class="sgr90">[b22a6f82] </span>FFMPEG_jll v9.1.0+0
-  <span class="sgr90">[a3f928ae] </span>Fontconfig_jll v2.18.4+0
+  <span class="sgr90">[a3f928ae] </span>Fontconfig_jll v2.19.0+0
   <span class="sgr90">[d7e528f0] </span>FreeType2_jll v2.15.0+0
   <span class="sgr90">[559328eb] </span>FriBidi_jll v1.0.19+0
   <span class="sgr90">[0656b61e] </span>GLFW_jll v3.5.1+0
@@ -304,4 +304,4 @@ Environment:
   <span class="sgr90">[8e850b90] </span>libblastrampoline_jll v5.15.0+0
   <span class="sgr90">[8e850ede] </span>nghttp2_jll v1.70.0+0
   <span class="sgr90">[3f19e933] </span>p7zip_jll v17.8.5+0
-<span class="sgr36"><span class="sgr1">Info</span></span> Packages marked with <span class="sgr33">⌅</span> have new versions available but compatibility constraints restrict them from upgrading. To see why use `status --outdated -m`</code></pre></details><p>You can also download the <a href="https://github.com/SciML/DiffEqCallbacks.jl/tree/gh-pages/v4.20.3/assets/Manifest.toml">manifest</a> file and the <a href="https://github.com/SciML/DiffEqCallbacks.jl/tree/gh-pages/v4.20.3/assets/Project.toml">project</a> file.</p></article><nav class="docs-footer"><a class="docs-footer-nextpage" href="output_saving/">Output and Saving Controls »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Sunday 27 December 2026 04:10">Sunday 27 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
+<span class="sgr36"><span class="sgr1">Info</span></span> Packages marked with <span class="sgr33">⌅</span> have new versions available but compatibility constraints restrict them from upgrading. To see why use `status --outdated -m`</code></pre></details><p>You can also download the <a href="https://github.com/SciML/DiffEqCallbacks.jl/tree/gh-pages/v4.20.3/assets/Manifest.toml">manifest</a> file and the <a href="https://github.com/SciML/DiffEqCallbacks.jl/tree/gh-pages/v4.20.3/assets/Project.toml">project</a> file.</p></article><nav class="docs-footer"><a class="docs-footer-nextpage" href="output_saving/">Output and Saving Controls »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Sunday 27 December 2026 19:28">Sunday 27 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
